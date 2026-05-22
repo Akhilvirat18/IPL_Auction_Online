@@ -34,3 +34,4 @@ client/replace.js
 tmp/
 *.tmp
 *.log
+.env
